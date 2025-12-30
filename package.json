@@ -1,0 +1,27 @@
+{
+  "name": "ghostflow-cli",
+  "version": "0.0.1",
+  "description": "GhostFlow Command Line Interface",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "ghostflow": "bin/ghostflow.js"
+  },
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsc",
+    "start": "node bin/ghostflow.js"
+  },
+  "dependencies": {
+    "@lmstudio/sdk": "^1.5.0",
+    "chalk": "^5.3.0",
+    "commander": "^12.1.0",
+    "playwright": "^1.49.1",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
